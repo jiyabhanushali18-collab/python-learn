@@ -1,0 +1,24 @@
+<html>
+<head>
+    <title>right triangular star  pattern - javascript</title>
+</head>
+<body>
+    <h2>right triangular star pattern - javascript</h2>
+    <pre id="pattern"></pre>
+
+    <script>
+        let rows = 5;
+        let pattern = '';
+
+        for (let i = 1; i <= rows; i++) {
+            for (let j = 1; j <= i; j++) {
+                pattern += '* ';
+            }
+            pattern += '\n';
+        }
+
+        document.getElementById('pattern').textContent = pattern;
+    </script>
+
+
+
